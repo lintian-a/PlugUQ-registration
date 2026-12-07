@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pluguq-registration"
+version = "0.1.0"
+description = "Transformation-equivariance uncertainty for pretrained registration models"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = ["torch>=2.0", "numpy>=1.23"]
+
+[project.optional-dependencies]
+elastic = ["torchio", "SimpleITK"]
+
+[tool.setuptools.packages.find]
+include = ["pluguq*"]
